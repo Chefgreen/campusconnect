@@ -1,0 +1,13 @@
+{
+  "name": "campusconnect-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "cd client && npm install && npm run build && cd .. && node -e \"const fs=require('fs'); fs.cpSync('client/dist', 'dist', {recursive:true});\"",
+    "start": "npx serve -s dist"
+  },
+  "dependencies": {
+    "serve": "^14.2.7"
+  }
+}
+

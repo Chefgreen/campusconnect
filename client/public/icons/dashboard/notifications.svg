@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bellGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8BF89E" />
+      <stop offset="45%" stop-color="#2FD399" />
+      <stop offset="100%" stop-color="#10A38B" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#bellGrad)" d="M256 32c-17.7 0-32 14.3-32 32v18.7C150.1 97.5 96 166.4 96 248v96l-34.7 34.7C50.2 389.8 56.7 408 72.5 408h367c15.8 0 22.3-18.2 11.2-29.3L416 344v-96c0-81.6-54.1-150.5-128-165.3V64c0-17.7-14.3-32-32-32zm-64 416c8.8 37 41.8 64 80 64s71.2-27 80-64H192z"/>
+</svg>
