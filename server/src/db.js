@@ -5,8 +5,11 @@ export const pool = mysql.createPool({
   host: config.db.host,
   port: config.db.port,
   user: config.db.user,
-  password: config.db.password,
+    password: config.db.password,
   database: config.db.database,
+  ssl: process.env.DB_SSL === 'true'
+    ? { minVersion: 'TLSv1.2' }
+    : undefined,
   waitForConnections: true,
   connectionLimit: 10,
   queueLimit: 0,
