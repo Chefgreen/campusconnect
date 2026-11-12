@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://campusconnect-api-e15w.onrender.com/api/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://campusconnect-api-e15w.onrender.com/uploads/:path*"
+    }
+  ]
+}
